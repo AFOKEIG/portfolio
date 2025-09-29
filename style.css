@@ -1,0 +1,213 @@
+
+*{
+  margin: 0;
+}
+body{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+:root{
+  --primary-color: white; 
+  --secondary-color: rgba(0, 0, 0, 0.927); 
+  --grey-colour: rgba(192, 186, 186, 0.053);
+}
+.darkTheme{
+  --primary-color: rgba(0, 0, 0, 0.927); 
+  --secondary-color: white; 
+  --grey-colour: rgb(49, 49, 49);
+}
+.header{
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color:var(--primary-color);
+  height: 50px;
+  padding-right: 70px;
+  font-size: 1.4rem;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  color: var(--secondary-color);
+}
+nav ul{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  cursor: pointer;
+}
+nav ul li{
+  list-style: none;
+  justify-content: space-between;
+  
+}
+nav ul li a{
+  text-decoration: none;
+  color: var(--secondary-color);
+  font-size: 1.3rem;
+}
+nav ul li a:hover{
+  color: hsl(0, 60%, 38%);
+}
+main{
+  position: relative;
+  height: 550px;
+  padding: 100px 70px;
+  background-color: var(--primary-color);
+  transition: 1s;
+  flex-wrap: wrap;
+}
+main .about{
+  display: flex;
+  justify-content: space-between;
+  color: var(--secondary-color);
+
+}
+main .about h1{
+  font-size: 4rem;
+  background: linear-gradient(100deg, var(--secondary-color), var(--primary-color));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin: 0px 0px 30px 0;
+}
+main .about p{
+  font-size: 2rem;
+  font-family:'Times New Roman', Times, serif;
+  margin: 0 0 30px 0;
+  color: rgb(87, 86, 86);
+}
+main .about .aboutMe{
+  width: 700px;
+}
+button{
+  outline: none;
+  border-radius: 6px;
+  padding: 10px;
+  font-size: 1.3rem;
+  font-family:'Times New Roman', Times, serif;
+}
+.port{
+  background-color: var(--secondary-color);
+  color: var(--primary-color);
+}
+.contact{
+  background-color: var(--primary-color);
+  color: var(--secondary-color);
+}
+.buttons{
+  display: flex;
+  gap:30px;
+  align-items: center;
+}
+.picture {
+  display: flex;
+  padding-right: 40px;
+  position: relative;
+  width: 30%;
+  height: 80%;
+}
+.picture .mainPic {
+  height: 370px;
+  width: 270px;
+  position: absolute;
+  top: 40px;
+  left: 90px;
+  z-index: 2;    /* keep it in front */
+}
+
+.picture .box1{
+  height: 470px;
+  width: 470px;
+  background-color: rgba(181, 187, 187, 0.347);
+  border-radius: 40px;
+  position: absolute;
+  border: 2px solid var(--secondary-color);
+  outline: none;
+}
+.picture .box2{
+  height: 370px;
+  width: 470px;
+  background-color: rgba(199, 199, 199, 0.171);
+  position: absolute;
+  top: 140px;
+  right: 30px;
+  border-radius: 70px 10px 70px 10px;
+  border: 2px solid var(--secondary-color);
+  outline: none;
+}
+.picture .circle{
+  height: 120px;
+  width: 120px;
+  border-radius: 50%;
+  background-color: hsla(340, 38%, 60%, 0.281);
+  position: absolute;
+  top: 450px;
+  left: 380px;
+  outline: none;
+  border: none;
+} 
+.work{
+  background-color: var(--grey-colour);
+  min-height: 400px;
+  padding-bottom: 70px;
+  
+}
+.work .text{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 2.2rem;
+  padding: 30px;
+  color: var(--secondary-color);
+}
+.experiences{
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+.work .experiences .frontEnd{
+  padding: 40px;
+  height: 240px;
+  width: 430px;
+  background-color: rgba(120, 116, 116, 0.119);
+  border-radius: 20px;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 1.4rem;
+  color: var(--secondary-color);
+}
+.work .experiences .analyst{
+  padding: 40px;
+  height: 240px;
+  width: 430px;
+  background-color: rgba(120, 116, 116, 0.119);
+  border-radius: 20px;
+  justify-content: center;
+  text-align: center;
+  font-size: 1.4rem;
+  color: var(--secondary-color);
+}
+.details{
+  padding: 4px 0 20px 0;
+}
+footer{
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 30px;
+  background-color: var(--primary-color);
+  font-size: 1.4rem;
+  color: var(--secondary-color);
+}
+footer .socials a{
+  font-size: 1.4rem;
+  color: var(--secondary-color);
+}
