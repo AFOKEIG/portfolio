@@ -112,10 +112,10 @@ button{
   font-size: 1.3rem;
   font-family:'Times New Roman', Times, serif;
   cursor: pointer;
+  transition: transform 240ms ease;
 }
 button:hover{
-  transform: translate(5%, -2%) scale(1); 
-  transition: 300ms;
+  transform: scale(1.04);
 }
 .port{
   background-color: var(--secondary-color);
